@@ -12,6 +12,8 @@ This directory is the versioned source of truth for personal agent skills.
 
 OpenAI-provided Codex skills remain outside this repository. Personal skills belong here. The personal `tmux` skill lives in `shared/tmux`, with `~/.codex/skills/tmux` linked to it by the installer.
 
+The `remote-testing` skill prepares native iPhone install links, Expo connections, and web previews. It lives in `shared/remote-testing`, with a Codex link managed by the installer.
+
 ## Updating shared skills
 
 Use the pinned CLI version so updates behave consistently across machines:

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remote testing"
+  short_description: "Install phone builds or share remote app previews"
+  default_prompt: "Use $remote-testing to let me test this app from my phone while away from my computer."
