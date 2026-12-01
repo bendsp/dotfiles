@@ -27,7 +27,7 @@ $HOME/.codex/skills/tmux/scripts/tmux_helper.py snapshot --lines 60
 $HOME/.codex/skills/tmux/scripts/tmux_helper.py search "strava"
 $HOME/.codex/skills/tmux/scripts/tmux_helper.py capture main:3.1 --lines 120
 $HOME/.codex/skills/tmux/scripts/tmux_helper.py send main:3.1 --text "npm test" --enter
-$HOME/.codex/skills/tmux/scripts/tmux_helper.py setup-codex --cwd "$HOME/Code/sandbox"
+$HOME/.codex/skills/tmux/scripts/tmux_helper.py setup-codex --session main --cwd "$HOME/Code/sandbox"
 ```
 
 ## Reading Rules
@@ -70,7 +70,7 @@ $HOME/.codex/skills/tmux/scripts/tmux_helper.py setup-codex --cwd "$HOME/Code/sa
 Create or reuse the dedicated workspace with:
 
 ```bash
-$HOME/.codex/skills/tmux/scripts/tmux_helper.py setup-codex --cwd "$HOME/Code/sandbox"
+$HOME/.codex/skills/tmux/scripts/tmux_helper.py setup-codex --session main --cwd "$HOME/Code/sandbox"
 ```
 
 ## Target Resolution
@@ -89,3 +89,8 @@ If a fuzzy target matches multiple panes, inspect with `list` or `snapshot` and 
 - In commentary, say which pane you are reading or writing when it matters.
 - After a write, show the confirming tail or summarize the effect.
 - If no plausible pane matches the request, say so and fall back to normal shell work.
+
+## One session
+
+- Keep exactly one tmux session, named `main`. Reuse it for every project and dev server. Use windows and panes within it to organize work.
+- If tmux is stopped, start `main`. If another session already exists, preserve any work still needed there before removing the extra session.
