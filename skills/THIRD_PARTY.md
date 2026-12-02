@@ -7,7 +7,7 @@ The shared skill store vendors material from the sources below. The `skills.sh` 
 | [cursor/plugins `pstack`](https://github.com/cursor/plugins/tree/main/pstack) | 13 | MIT, Copyright (c) 2026 Lauren Tan |
 | [clerk/skills](https://github.com/clerk/skills) | 11 | MIT in each skill's metadata |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 5 | MIT, Copyright (c) 2025 Corey Haines |
-| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 3 | MIT, Copyright (c) 2026 Emil Kowalski |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/cbf285494554afb6fcf8cf8f6be15c47a404e784) | 21 | [MIT, Copyright (c) 2026 Emil Kowalski](licenses/emilkowalski-skills.txt) |
 | [anthropics/skills](https://github.com/anthropics/skills) | 2 | Apache-2.0 files included with the installed skills |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | 1 | MIT, Copyright (c) 2026 Vercel, Inc. |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | 1 | MIT in the installed skill's metadata |
