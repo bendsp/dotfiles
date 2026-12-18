@@ -493,4 +493,4 @@ For implementation, see the [tools registry](https://github.com/coreyhaines31/ma
 - **content-strategy**: For planning what content to create
 - **competitors**: For building comparison pages that get cited
 - **programmatic-seo**: For building SEO pages at scale
-- **copywriting**: For writing content that's both human-readable and AI-extractable
+- **taste-copywriting**: For writing content that's both human-readable and AI-extractable

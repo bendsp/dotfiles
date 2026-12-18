@@ -38,15 +38,6 @@
       "installedAt": "2026-03-18T14:19:38.561Z",
       "updatedAt": "2026-08-19T14:13:21.152Z"
     },
-    "frontend-design": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/anthropics/skills.git",
-      "skillPath": "skills/frontend-design/SKILL.md",
-      "skillFolderHash": "0d5b74a14bdf3ebcd64f352d06376a2ef05ed296",
-      "installedAt": "2026-03-26T13:33:43.939Z",
-      "updatedAt": "2026-08-19T14:13:19.655Z"
-    },
     "clerk": {
       "source": "clerk/skills",
       "sourceType": "github",
@@ -85,26 +76,6 @@
       "installedAt": "2026-05-06T12:45:17.399Z",
       "updatedAt": "2026-08-27T09:48:08.816Z"
     },
-    "clerk-android": {
-      "source": "clerk/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/clerk/skills.git",
-      "skillPath": "skills/mobile/clerk-android/SKILL.md",
-      "skillFolderHash": "814e0c4ca915370d20a7ec3eba78bb7521bd61f0",
-      "pluginName": "mobile",
-      "installedAt": "2026-05-06T12:45:17.942Z",
-      "updatedAt": "2026-05-06T12:45:17.942Z"
-    },
-    "clerk-swift": {
-      "source": "clerk/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/clerk/skills.git",
-      "skillPath": "skills/mobile/clerk-swift/SKILL.md",
-      "skillFolderHash": "dcc86bf7a2b3c6e53d09e2b9d6732e5c0b9e4871",
-      "pluginName": "mobile",
-      "installedAt": "2026-05-06T12:45:18.454Z",
-      "updatedAt": "2026-05-06T12:45:18.454Z"
-    },
     "clerk-react-patterns": {
       "source": "clerk/skills",
       "sourceType": "github",
@@ -114,15 +85,6 @@
       "pluginName": "frameworks",
       "installedAt": "2026-05-06T12:45:18.966Z",
       "updatedAt": "2026-05-06T12:45:18.966Z"
-    },
-    "clerk-react-router-patterns": {
-      "source": "clerk/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/clerk/skills.git",
-      "skillPath": "skills/frameworks/clerk-react-router-patterns/SKILL.md",
-      "skillFolderHash": "73827765f49e341ae2e7db902a6e48ed230da06a",
-      "installedAt": "2026-05-06T12:45:19.478Z",
-      "updatedAt": "2026-08-19T14:13:29.359Z"
     },
     "clerk-nextjs-patterns": {
       "source": "clerk/skills",
@@ -168,15 +130,6 @@
       "skillFolderHash": "4a44e78f996f1e1877ab6d2c82596c64c36e8bb9",
       "installedAt": "2026-08-10T14:00:36.957Z",
       "updatedAt": "2026-12-02T15:13:39.463Z"
-    },
-    "copywriting": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
-      "skillPath": "skills/copywriting/SKILL.md",
-      "skillFolderHash": "e5457b0306878bac731cda9a05e8b68d882b7b40",
-      "installedAt": "2026-08-10T14:00:36.957Z",
-      "updatedAt": "2026-08-27T09:47:38.920Z"
     },
     "seo-audit": {
       "source": "coreyhaines31/marketingskills",
@@ -474,15 +427,6 @@
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
       "skillPath": "skills/mobile-native/SKILL.md",
       "skillFolderHash": "a728bbf1f4a20873d3c041a9151da4b710a86ae2",
-      "installedAt": "2026-12-02T15:13:39.464Z",
-      "updatedAt": "2026-12-02T15:13:39.464Z"
-    },
-    "pick-ui-library": {
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "skillPath": "skills/pick-ui-library/SKILL.md",
-      "skillFolderHash": "334d4ea8c0e85462389925d88ffd513b8de7ae62",
       "installedAt": "2026-12-02T15:13:39.464Z",
       "updatedAt": "2026-12-02T15:13:39.464Z"
     },

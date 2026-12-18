@@ -24,8 +24,8 @@ Activate when either is true:
 - The project is Expo/React Native (`app.json` / `app.config.js`, `expo` in `package.json`, `metro.config.js`, `@clerk/expo` dependency).
 
 Route away when:
-- Native iOS/Swift project (`.xcodeproj`, `Package.swift`) → `clerk-swift`
-- Native Android/Kotlin project (`build.gradle` without React Native) → `clerk-android`
+- Native iOS/Swift project (`.xcodeproj`, `Package.swift`) → Clerk’s native iOS documentation
+- Native Android/Kotlin project (`build.gradle` without React Native) → Clerk’s native Android documentation
 - Web-only framework (Next.js, Remix, plain React, etc.) → the matching framework skill
 
 ## Intent Map
@@ -110,7 +110,6 @@ Do not blend prebuilt components and custom flows for the same auth step (e.g. `
 ## See Also
 
 - `clerk` — top-level router
-- `clerk-swift` / `clerk-android` — native mobile SDKs
 - `clerk-orgs`, `clerk-billing`, `clerk-webhooks` — feature skills (hooks work the same in Expo)
 - Installed package source: `node_modules/@clerk/expo/`
 - https://clerk.com/docs/getting-started/quickstart (Expo SDK tab)

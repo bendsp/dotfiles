@@ -1,10 +1,8 @@
 ---
 name: clerk
 description: Clerk authentication router. Use when user asks about Clerk CLI operations,
-  adding authentication, setting up Clerk, custom sign-in flows, Swift or native iOS
-  auth, native Android auth, Next.js patterns, React patterns, Vue patterns, Nuxt
-  patterns, Astro patterns, TanStack Start patterns, Expo patterns, React Router
-  patterns, Chrome Extension patterns, organizations, billing, subscriptions, payments,
+  adding authentication, setting up Clerk, custom sign-in flows, Next.js patterns, React patterns, Vue patterns, Nuxt
+  patterns, Astro patterns, TanStack Start patterns, Expo patterns, Chrome Extension patterns, organizations, billing, subscriptions, payments,
   pricing, plans, seat-based pricing, feature entitlements, syncing users, testing,
   impersonating a user, or testing webhooks locally.
   Automatically routes to the specific skill based on their task.
@@ -64,11 +62,6 @@ All skills are written for the current SDK. When something differs in Core 2, it
 - Protected routes, auth guards
 - Router integration
 
-**React Router patterns** → Use `clerk-react-router-patterns`
-- Loaders & actions with auth
-- Route protection
-- SSR auth
-
 **Vue patterns** → Use `clerk-vue-patterns`
 - Composables (`useAuth`, `useUser`, `useClerk`)
 - Vue Router guards
@@ -123,17 +116,6 @@ All skills are written for the current SDK. When something differs in Core 2, it
 - Auth flow testing
 - Test utilities
 
-**Swift / native iOS auth** → Use `clerk-swift`
-- Native iOS Swift and SwiftUI projects
-- ClerkKit and ClerkKitUI implementation guidance
-- Source-driven patterns from `clerk-ios`
-
-**Android / native mobile auth** → Use `clerk-android`
-- Native Android Kotlin and Jetpack Compose projects
-- `clerk-android-api` and `clerk-android-ui` implementation guidance
-- Source-driven patterns from `clerk-android`
-- Do not use for Expo or React Native projects
-
 **Backend REST API** → Use `clerk-backend-api`
 - Browse API tags and endpoints
 - Inspect endpoint schemas
@@ -147,7 +129,6 @@ If you know your task, you can directly access:
 - `/clerk-custom-ui` - Custom flows & appearance
 - `/clerk-nextjs-patterns` - Next.js patterns
 - `/clerk-react-patterns` - React patterns
-- `/clerk-react-router-patterns` - React Router patterns
 - `/clerk-vue-patterns` - Vue patterns
 - `/clerk-nuxt-patterns` - Nuxt patterns
 - `/clerk-astro-patterns` - Astro patterns
@@ -158,8 +139,6 @@ If you know your task, you can directly access:
 - `/clerk-billing` - Billing & subscriptions
 - `/clerk-webhooks` - Webhooks
 - `/clerk-testing` - Testing
-- `/clerk-swift` - Swift/native iOS
-- `/clerk-android` - Native Android
 - `/clerk-backend-api` - Backend REST API
 
 Or describe what you need and I'll recommend the right one.
