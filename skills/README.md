@@ -29,6 +29,12 @@ git diff -- skills
 
 The vendored `ai-seo` skill has one packaging compatibility patch: its repository-relative `../../tools/REGISTRY.md` link points to the upstream GitHub file instead. A full upstream update may overwrite this line; `./skills/audit.sh` will then reject the link for escaping the shared skill root.
 
+## Updating Taste
+
+Use the [upstream packaging script](https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/tools/pack.mjs) with Node 22 or later. Run `node tools/pack.mjs` in the upstream checkout and unpack both ZIP files from `.taste-skill/` into `shared/`. These packages include the current design tools, guides, fonts and licenses. They omit the legacy kit and Claude hook.
+
+The registry tracks the two upstream source trees. After a general skills update, rebuild the compact packages at the new revision and update the attribution.
+
 ## Installing the links
 
 Run the repository installer:

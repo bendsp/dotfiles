@@ -14,5 +14,6 @@ The shared skill store vendors material from the sources below. The `skills.sh` 
 | [obra/superpowers](https://github.com/obra/superpowers) | 1 | MIT, Copyright (c) 2025 Jesse Vincent |
 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 1 | MIT, Copyright (c) 2023 shadcn |
 | [shadcn/improve](https://github.com/shadcn/improve) | 1 | MIT in the installed skill's metadata |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill/tree/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb) | 2 | [MIT, Copyright (c) 2026 Leonxlnx](shared/design-taste-frontend/LICENSE). Font licenses are included with the fonts. |
 
 The full MIT permission notice used by the MIT-licensed sources is included in `licenses/MIT.txt`. Preserve this file, the upstream license links, and the Apache license files when updating or replacing skills.

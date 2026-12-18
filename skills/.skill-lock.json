@@ -521,6 +521,24 @@
       "skillFolderHash": "631930d487cf9871128f582d309531481d26cabe",
       "installedAt": "2026-12-02T15:13:39.465Z",
       "updatedAt": "2026-12-02T15:13:39.465Z"
+    },
+    "design-taste-frontend": {
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "skillFolderHash": "de5b177299737cfe1239e655fc0f38251b01bd3e",
+      "installedAt": "2026-12-18T10:59:07.356Z",
+      "updatedAt": "2026-12-18T10:59:07.356Z"
+    },
+    "taste-copywriting": {
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
+      "skillPath": "skills/taste-copywriting/SKILL.md",
+      "skillFolderHash": "0223012a47aa699cc7d97edeae5a1ce76165f476",
+      "installedAt": "2026-12-18T10:59:07.356Z",
+      "updatedAt": "2026-12-18T10:59:07.356Z"
     }
   },
   "dismissed": {
